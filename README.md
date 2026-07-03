@@ -46,7 +46,7 @@ In dieser Lerneinheit lernen Sie: Wie wird die Fassade vorbereitet? Wie wird die
 
 <center>
 
-![Maler an der Fassade](assets/images/maler_gray.jpg "[_Quelle: Pixabay_]")<!-- style="max-width: 550px; width: 100%" -->
+![Schwarz-Weiß-Foto eines Malers auf einer Leiter, der mit einer Farbrolle eine Wand streicht.](assets/images/maler_gray.jpg "Maler beim Streichen einer Wand mit Farbrolle und Farbeimer. Bild von [jbooba via Pixabay](https://pixabay.com/photos/man-painter-painting-worker-brush-7469738/), Pixabay Content License, veröffentlicht am 23. September 2022.")<!-- style="max-width: 550px; width: 100%" -->
 
 </center>
 
@@ -243,6 +243,6 @@ Nach dem Aushärten der Armierungsschicht folgt die Beschichtung. Sie besteht au
 
 <center>
 
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")<!-- style="max-width: 400px; width: 100%" -->
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")<!-- style="max-width: 400px; width: 100%" -->
 
 </center>
